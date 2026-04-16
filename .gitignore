@@ -2,6 +2,19 @@
 __pycache__/
 *.py[codz]
 *$py.class
+output/
+.idea/
+env/
+work_dirs/
+mmdet.egg-info/
+__pycache__/
+language_evaluation/
+hallucination/
+*.out
+*.txt
+*.py[cod]
+*$.py.class*.pth
+*.ckpt
 
 # C extensions
 *.so
